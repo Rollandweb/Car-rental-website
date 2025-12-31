@@ -1,0 +1,262 @@
+body {
+  padding-top: 70px; 
+}
+
+.sign-btn, .signn-btn{
+    transition: all 0.3s ease;
+}
+
+.sign-btn:hover, .signn-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.4);
+}
+
+.signn-btn:hover{
+    background-color: black;
+}
+
+
+
+
+.navbar .nav-link {
+  color: white !important;
+   transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  transform: translateY(-3px) !important;
+}
+
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
+
+
+.hero {
+  min-height: 90vh; 
+  background: rgb(19, 18, 18);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero h1 {
+  line-height: 1.2;
+  color: white;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: white;
+}
+
+.hero .btn {
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+.hero-image-wrapper {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto;
+  filter: brightness(1.05);
+}
+
+.hero-image-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(to top, rgba(19, 18, 18, 1) 0%, rgba(19, 18, 18, 0) 10%, rgba(19, 18, 18, 0) 90%, rgba(19, 18, 18, 1) 100%),
+    linear-gradient(to left, rgba(19, 18, 18, 1) 0%, rgba(19, 18, 18, 0) 10%, rgba(19, 18, 18, 0) 90%, rgba(19, 18, 18, 1) 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%, 100% 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.search-car{
+    transition: all 0.3s ease;
+    height: auto;
+    margin-top: 30px;
+
+}
+
+.search-car:hover{
+  background-color: rgb(19, 18, 18) !important; 
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+.book-btn {
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: rgb(19, 18, 18) !important; 
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+}
+
+.dropdown-menu .dropdown-item {
+  color: white; 
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  color: #00aaff; 
+  background-color: #00aaff; 
+}
+
+
+
+.booking-section {
+  margin-top: -80px;
+  position: relative;
+  z-index: 5;
+}
+
+.booking-box {
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.05);
+}
+
+.booking-box input,
+.booking-box select {
+  height: 45px;
+  border-radius: 10px;
+}
+
+
+.theme-toggle {
+  position: relative;
+  display: inline-block;
+  align-items: center;
+}
+
+.theme-toggle input {
+  display: none;
+}
+
+.toggle {
+  width: 60px;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.4s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* The sliding ball */
+.toggle .ball {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.4s ease;
+  z-index: 2;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Icons inside toggle */
+.toggle .icon {
+  font-size: 15px;
+  color: #222;
+  z-index: 1;
+  position: relative;
+  transition: opacity 0.4s ease, color 0.4s ease;
+}
+
+.toggle .moon {
+  margin-left: 5px;
+}
+
+.toggle .sun {
+  margin-right: 5px;
+  color: #fff;
+}
+
+/* When toggled (dark mode) */
+#themeSwitch:checked + .toggle {
+  background: #0d6efd;
+}
+
+#themeSwitch:checked + .toggle .ball {
+  transform: translateX(30px);
+}
+
+#themeSwitch:checked + .toggle .moon {
+  opacity: 1;
+}
+
+#themeSwitch:checked + .toggle .sun {
+  opacity: 0;
+}
+
+.toggle .icon {
+  color: #fff; 
+}
+
+.hidden-left, .hidden-right {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+}
+
+.hidden-left{
+ transform: translateX(-70px); /* start slightly off-screen to the right */
+}
+
+.hidden-right{
+  transform: translateX(50px); /* start slightly off-screen to the left */
+}
+
+/* Start hidden */
+.fade-hidden {
+  opacity: 0;
+  transition: opacity 2.5s ease-out; /* smooth fade */
+}
+
+.hidden-bottom {
+  opacity: 1;
+  transform: translateY(200px); /* move down by 50px (within its div) */
+  transition: all 0.8s ease-out;
+}
+
+
+
+/* When visible */
+.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* When it appears */
+.fade-show {
+  opacity: 1;
+}

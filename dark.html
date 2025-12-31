@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AureonFT - Car Rental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="dark.css">
+</head>
+
+<body style="background-color: rgb(19, 18, 18);">
+    <section id="navigation-container">
+        <nav class="navbar navbar-expand-lg bg-darkshadow-lg py-3 fixed-top" style="background-color: black;">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3" href="#">
+                    <span style="color:#ffff;">Aureon</span><span style="color:#0d6efd;">FT</span>
+                </a>
+
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0" style="color: white;">
+                        <li class="nav-item mx-2">
+                            <a class="nav-link active fw-medium" aria-current="page" href="index.html"
+                                style="color: white;">About</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link fw-medium" href="#" style="color: white;">Services</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link fw-medium" href="#" style="color: white;">Car Catalogue</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link fw-medium" href="#" style="color: white;">FAQ</a>
+                        </li>
+                        <li class="nav-item dropdown mx-2">
+                            <a class="nav-link dropdown-toggle fw-medium" href="#" style="color: white;"
+                                id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow-sm"
+                                style="box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4); border-radius:10px; backdrop-filter: blur(15px); background: rgba(255, 255, 255, 0.1); border: rgba(255, 255, 255, 0.4); z-index: 10; overflow:hidden;">
+                                <li><a class="dropdown-item" href="#" style="color: white;">Contact</a></li>
+                                <li><a class="dropdown-item" href="#" style="color: white;">Blog</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-primary me-2 sign-btn" style="color: white;">Sign In</a>
+                        <a href="#" class="btn btn-primary signn-btn" style="color: white;">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+            <div class="theme-toggle ms-3 me-5">
+                <input type="checkbox" id="themeSwitch">
+                <label for="themeSwitch" class="toggle">
+                    <i class="bi bi-moon-fill icon moon"></i>
+                    <i class="bi bi-sun-fill icon sun"></i>
+                    <span class="ball"></span>
+                </label>
+            </div>
+
+
+        </nav>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 text-center text-lg-start">
+                    <h1 class="display-4 fw-bold mb-3 hidden-left">
+                        Let <span class="text-primary">comfort</span> be your travel companion.
+                    </h1>
+                    <p class="text-secondary mb-4 hidden-left">
+                        Experience the ease of luxury rides, seamless booking, and the freedom to go wherever comfort
+                        takes you.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3 hidden-right">
+                        <a href="#" class="btn btn-primary px-4 py-2 book-btn">Book Now</a>
+                        <button class="btn btn-outline-light d-flex align-items-center">
+                            <i class="bi bi-play-circle-fill me-2"></i> Watch Video
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center position-relative">
+                    <div class="hero-image-wrapper">
+                        <img src="hyundai-motor-group-yXT2M5dsm3E-unsplash.jpg" alt="Luxury Car"
+                            class="hero-image img-fluid fade-hidden">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container hidden-left"
+            style="box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4); position: relative; border-radius:20px; backdrop-filter: blur(15px); background: black; border: rgba(255, 255, 255, 0.4); z-index: 10; overflow:hidden;">
+            <div class="booking-box shadow-sm p-4 rounded-4 ">
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-2">
+                        <label class="form-label fw-semibold text-secondary">Pick-up Location</label>
+                        <input type="text" class="form-control" placeholder="Enter city or airport">
+                    </div>
+                    <div class="col-md-2">
+                        <label class="form-label fw-semibold text-secondary">Drop-off Location</label>
+                        <input type="text" class="form-control" placeholder="Enter destination">
+                    </div>
+                    <div class="col-md-2">
+                        <label class="form-label fw-semibold text-secondary">Pick-up Date</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-2">
+                        <label class="form-label fw-semibold text-secondary">Return Date</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-2">
+                        <label class="form-label fw-semibold text-secondary">Car Type</label>
+                        <select class="form-select">
+                            <option selected>Select type</option>
+                            <option>Economy</option>
+                            <option>Luxury</option>
+                            <option>SUV</option>
+                            <option>Convertible</option>
+                            <option>Electric</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2 d-flex align-items-end">
+                        <button class="btn btn-primary pe-5 ps-5 fw-semibold py-2  search-car">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+        </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
